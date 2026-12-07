@@ -38,3 +38,9 @@ dist-ssr/
 Thumbs.db
 ehthumbs.db
 desktop.ini
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.cloudflare/
