@@ -122,22 +122,18 @@ web-profile/
 
 ---
 
-## 🐳 Deployment via Docker & GHCR
+## ☁️ Deployment via Cloudflare Workers
 
-Project ini telah dikonfigurasi dengan **GitHub Actions** untuk otomatis meng-compile dan mem-publish image ke **GitHub Container Registry (GHCR)** setiap ada push ke branch `main`. Di server atau lokal, kita hanya perlu pull image yang sudah jadi tanpa perlu compile ulang.
+Project ini dikonfigurasi untuk dideploy sebagai **Cloudflare Workers (Static Assets)** melalui `cloudflare.config.ts` dan `@cloudflare/vite-plugin`.
 
-### Menjalankan dengan Docker Compose
+### Deploy via CLI
 
-1. Pastikan file `.env` sudah terisi dengan token tunnel dan konfigurasi port.
-2. Jalankan:
-   ```bash
-   docker compose pull
-   docker compose up -d
-   ```
-   Atau gunakan script deployment PowerShell:
-   ```powershell
-   .\deploy.ps1
-   ```
+```bash
+npx cf auth login
+npm run deploy
+```
+
+Atau hubungkan repository GitHub ke **Workers Builds** di Cloudflare Dashboard dengan build command `npx cf build` dan deploy command `npx cf deploy --prebuilt`.
 
 ---
 
