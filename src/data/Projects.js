@@ -7,7 +7,7 @@ export const projects = [
             'Website berfungsi sebagai portal bagi guru dan siswa dalam proses penilaian dan pembelajaran. Memiliki 3 role (guru, siswa, admin) dengan input nilai bulanan, presensi, dan perhitungan rata-rata semester otomatis agar orang tua bisa memantau perkembangan anak secara langsung.',
         tags: ['MySQL', 'Laravel', 'React', 'Tailwind CSS'],
         year: '2022',
-        link: import.meta.env.VITE_PROJECT_1_URL || 'https://siamialghivari.mfarhanf.dpdns.org/',
+        //link: import.meta.env.VITE_PROJECT_1_URL || 'https://siamialghivari.mfarhanf.dpdns.org/',
     },
     {
         number: '02',
@@ -17,7 +17,7 @@ export const projects = [
             'Sistem ujian online untuk mempermudah tes kompetensi peserta. Memiliki 3 role (guru, siswa, admin), diakses guru/admin via web dan siswa via mobile (Android). Mendukung import soal, notifikasi ujian, proktoring, dan perhitungan skor otomatis.',
         tags: ['PostgreSQL', 'Flutter', 'Google Firebase'],
         year: '2026',
-        link: import.meta.env.VITE_PROJECT_2_URL || 'https://cbtsystem.mfarhanf.dpdns.org/',
+        //link: import.meta.env.VITE_PROJECT_2_URL || 'https://cbtsystem.mfarhanf.dpdns.org/',
     },
     {
         number: '03',
@@ -27,7 +27,7 @@ export const projects = [
             'Website artikel untuk Ujian Masuk IT CMI, menggunakan Laravel, MySQL, Eloquent, dan Blade. Proyek demo dengan antarmuka berbahasa Indonesia; bukan situs resmi Klinik Utama CMI.',
         tags: ['MySQL', 'Laravel', 'Blade'],
         year: '2026',
-        link: import.meta.env.VITE_PROJECT_4_URL || 'https://bacacmiv1.mfarhanf.dpdns.org/',
+        //link: import.meta.env.VITE_PROJECT_4_URL || 'https://bacacmiv1.mfarhanf.dpdns.org/',
     },
     {
         number: '04',
@@ -37,7 +37,7 @@ export const projects = [
             'A luxury resale boutique web application for thoughtfully selected bags, small leather goods, and accessories with a second chapter.',
         tags: ['SQLite', 'Go', 'React', 'Tailwind CSS'],
         year: '2026',
-        link: import.meta.env.VITE_PROJECT_5_URL || 'https://miravale.mfarhanf.dpdns.org/',
+        //link: import.meta.env.VITE_PROJECT_5_URL || 'https://miravale.mfarhanf.dpdns.org/',
     },
     {
         number: '05',
@@ -47,6 +47,6 @@ export const projects = [
             'Reparo adalah platform manajemen operasional servis dan pemeliharaan perangkat (Maintenance & Repair Operations Web & Mobile Platform). Sistem ini dirancang untuk mendigitalisasi seluruh siklus hidup layanan reparasi secara transparan, akuntabel, dan terstruktur—menghubungkan Pelanggan, Kasir, Teknisi, dan Admin Operasional dalam satu ekosistem terpadu.',
         tags: ['SQLite', 'Laravel', 'Flutter'],
         year: '2026',
-        link: import.meta.env.VITE_PROJECT_4_URL || 'https://reparov1.mfarhanf.dpdns.org/',
+        //link: import.meta.env.VITE_PROJECT_4_URL || 'https://reparov1.mfarhanf.dpdns.org/',
     },
 ]
